@@ -1,0 +1,46 @@
+.form-box {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #faf6ee;
+  border: 1px solid #e6dbc3;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #4a3426;
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  color: #4a3426;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a3426;
+}
+
+.resultat {
+  margin-top: 20px;
+  padding: 10px;
+  background: #e6dbc3;
+  border-radius: 6px;
+}
+
+.resultat p {
+  margin: 5px 0;
+  color: #4a3426;
+}

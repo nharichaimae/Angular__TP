@@ -1,0 +1,14 @@
+<div class="form-box">
+  <h2>Formulaire</h2>
+
+  <label>Email</label>
+  <input [(ngModel)]="email" placeholder="Votre email" />
+
+  <label>Nom</label>
+  <input [(ngModel)]="nom" placeholder="Votre nom" />
+
+  <div class="resultat">
+    <p>Email : {{ email() }}</p>
+    <p>Nom : {{ nom() }}</p>
+  </div>
+</div>
